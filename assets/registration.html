@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Registration - Arifsantyo tanga teul kapu</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="bg-slate-50 text-slate-800 flex flex-col min-h-screen font-sans">
+
+  <header class="bg-white border-b border-slate-200 sticky top-0 z-50">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+      <div class="flex justify-between items-center h-16">
+        <a href="index.html" class="text-lg font-bold text-blue-700">Arif</a>
+
+        <nav class="hidden md:flex space-x-6 text-sm font-medium">
+          <a href="index.html" class="text-slate-600 hover:text-blue-700 transition">Home</a>
+          <a href="about.html" class="text-slate-600 hover:text-blue-700 transition">About Me</a>
+          <a href="portfolio.html" class="text-slate-600 hover:text-blue-700 transition">Portfolio</a>
+          <a href="grade.html" class="text-slate-600 hover:text-blue-700 transition">Grade System</a>
+          <a href="registration.html" class="text-blue-700 border-b-2 border-blue-700 pb-1">Registration</a>
+        </nav>
+
+        <button id="menu-btn" type="button" aria-label="Toggle Menu" class="md:hidden p-2 rounded-md text-slate-600 hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-blue-500">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-200 px-4 py-3 space-y-2 text-sm font-medium">
+      <a href="index.html" class="block py-1 text-slate-600 hover:text-blue-700">Home</a>
+      <a href="about.html" class="block py-1 text-slate-600 hover:text-blue-700">About Me</a>
+      <a href="portfolio.html" class="block py-1 text-slate-600 hover:text-blue-700">Portfolio</a>
+      <a href="grade.html" class="block py-1 text-slate-600 hover:text-blue-700">Grade System</a>
+      <a href="registration.html" class="block py-1 text-blue-700 font-semibold">Registration</a>
+    </nav>
+  </header>
+
+  <main class="flex-grow max-w-2xl mx-auto px-4 sm:px-6 py-12 w-full">
+    <div class="mb-6">
+      <h1 class="text-2xl sm:text-3xl font-bold text-slate-900">Student Registration Form</h1>
+      <p class="text-sm text-slate-600 mt-1">Fill in all required fields below. Use fictional data for testing.</p>
+    </div>
+
+    <section class="bg-white rounded-xl border border-slate-200 shadow-sm p-6 sm:p-8">
+      <form id="registration-form" class="space-y-5" novalidate>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label for="first-name" class="block text-sm font-medium text-slate-700 mb-1">First Name</label>
+            <input type="text" id="first-name" placeholder="Enter first name" class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 transition" />
+            <p id="error-first-name" class="hidden text-xs text-red-600 mt-1"></p>
+          </div>
+
+          <div>
+            <label for="last-name" class="block text-sm font-medium text-slate-700 mb-1">Last Name</label>
+            <input type="text" id="last-name" placeholder="Enter last name" class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 transition" />
+            <p id="error-last-name" class="hidden text-xs text-red-600 mt-1"></p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label for="nim" class="block text-sm font-medium text-slate-700 mb-1">NIM</label>
+            <input type="text" id="nim" placeholder="e.g., 2582001" class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 transition" />
+            <p id="error-nim" class="hidden text-xs text-red-600 mt-1"></p>
+          </div>
+
+          <div>
+            <label for="phone" class="block text-sm font-medium text-slate-700 mb-1">Phone Number</label>
+            <input type="text" id="phone" placeholder="e.g., 081234567890" class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 transition" />
+            <p id="error-phone" class="hidden text-xs text-red-600 mt-1"></p>
+          </div>
+        </div>
+
+        <div>
+          <label for="email" class="block text-sm font-medium text-slate-700 mb-1">Email (@unai.edu)</label>
+          <input type="email" id="email" placeholder="e.g., 2582001@unai.edu" class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 transition" />
+          <p id="error-email" class="hidden text-xs text-red-600 mt-1"></p>
+        </div>
+
+        <div>
+          <label for="password" class="block text-sm font-medium text-slate-700 mb-1">Password</label>
+          <input type="password" id="password" placeholder="8-16 characters (upper, lower, number)" class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 transition" />
+          <p id="error-password" class="hidden text-xs text-red-600 mt-1"></p>
+        </div>
+
+        <button type="submit" class="w-full bg-blue-700 text-white py-2.5 rounded-lg text-sm font-medium hover:bg-blue-800 focus:outline-none focus:ring-2 focus:ring-blue-500 transition">
+          Submit
+        </button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="bg-slate-900 text-slate-300 py-6 mt-auto">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row justify-between items-center gap-3 text-sm">
+      <p>&copy; 2026 Arifsantyo tanga teul kapu. All rights reserved.</p>
+      <div class="flex space-x-5">
+        <a href="https://github.com/[username]" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">GitHub</a>
+        <a href="https://linkedin.com/in/[username]" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">LinkedIn</a>
+        <a href="mailto:[email]@unai.edu" class="hover:text-white transition">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/nav.js"></script>
+  <script src="assets/js/registration.js"></script>
+</body>
+</html>

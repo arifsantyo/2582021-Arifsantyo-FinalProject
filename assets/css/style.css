@@ -1,0 +1,12 @@
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+input {
+  background-color: #ffffff;
+  color: #0f172a;
+}
